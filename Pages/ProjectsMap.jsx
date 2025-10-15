@@ -55,8 +55,8 @@ export default function ProjectsMap() {
           <CardTitle>Interactive Geographical View</CardTitle>
           <CardDescription>Visualize project locations, progress, and fund distribution across the country.</CardDescription>
         </CardHeader>
-        <CardContent className="flex-grow p-0">
-          <MapContainer center={[20.5937, 78.9629]} zoom={5} scrollWheelZoom={true} style={{ height: '100%', width: '100%' }}>
+        <CardContent className="flex-grow p-0 min-h-[500px]">
+          <MapContainer center={[20.5937, 78.9629]} zoom={5} scrollWheelZoom={true} style={{ height: '100%', width: '100%', minHeight: '500px' }}>
             <TileLayer
               attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
               url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"

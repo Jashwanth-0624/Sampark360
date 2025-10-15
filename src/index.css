@@ -2,5 +2,17 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Import Leaflet CSS */
+@import url('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css');
+
 /* Optional: smooth fonts */
 html, body, #root { height: 100%; }
+
+/* Fix Leaflet marker icon */
+.leaflet-default-icon-path {
+  background-image: url("https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png");
+}
+
+.leaflet-default-shadow-path {
+  background-image: url("https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png");
+}
